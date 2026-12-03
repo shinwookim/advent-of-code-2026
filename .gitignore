@@ -61,3 +61,12 @@ target/
 
 # Notebook Checkpoints
 .ipynb_checkpoints/
+
+
+__pycache__/
+.pytest_cache/
+.venv/
+.env
+*.py[cod]
+inputs/**/day*.txt
+!inputs/**/day*.example.txt
